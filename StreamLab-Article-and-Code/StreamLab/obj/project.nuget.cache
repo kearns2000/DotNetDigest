@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "0jhK1IzoJEE=",
+  "success": true,
+  "projectFilePath": "/Users/patrickkearns/DotNetDigest/StreamLab-Article-and-Code/StreamLab/StreamLab.csproj",
+  "expectedPackageFiles": [
+    "/Users/patrickkearns/.nuget/packages/microsoft.extensions.ai.abstractions/10.10.0/microsoft.extensions.ai.abstractions.10.10.0.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/microsoft.netcore.app.ref/10.0.16/microsoft.netcore.app.ref.10.0.16.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.16/microsoft.aspnetcore.app.ref.10.0.16.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/microsoft.netcore.app.host.osx-arm64/10.0.16/microsoft.netcore.app.host.osx-arm64.10.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}
