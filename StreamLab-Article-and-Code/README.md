@@ -1,5 +1,8 @@
 # How Much Garbage Does a Single AI Response Generate in .NET?
 
+[![.NET](https://img.shields.io/badge/.NET-10.0-512BD4)](https://dotnet.microsoft.com/download/dotnet/10.0)
+[![GitHub](https://img.shields.io/badge/GitHub-kearns2000%2FDotNetDigest-181717)](https://github.com/kearns2000/DotNetDigest)
+
 Start with the HTML file for the interactive article. The Markdown file uses the illustrations in `diagrams/`. Each has a PNG and an editable SVG. Keep that folder next to the Markdown file. The diagrams and tables reproduce the supplied measurements.
 
 ## Run the experiment
