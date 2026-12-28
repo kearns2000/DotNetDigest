@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "rWFmSNn6PD0=",
+  "success": true,
+  "projectFilePath": "/Users/patrickkearns/DotNetDigest/Hidden-Cost-Of-Padding/src/PaddingLab/PaddingLab.csproj",
+  "expectedPackageFiles": [
+    "/Users/patrickkearns/.nuget/packages/google.protobuf/3.30.2/google.protobuf.3.30.2.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/microsoft.ml.onnxruntime/1.24.4/microsoft.ml.onnxruntime.1.24.4.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/microsoft.ml.onnxruntime.managed/1.24.4/microsoft.ml.onnxruntime.managed.1.24.4.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/microsoft.ml.tokenizers/2.0.1/microsoft.ml.tokenizers.2.0.1.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/system.numerics.tensors/9.0.0/system.numerics.tensors.9.0.0.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/microsoft.netcore.app.ref/10.0.16/microsoft.netcore.app.ref.10.0.16.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.16/microsoft.aspnetcore.app.ref.10.0.16.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/microsoft.netcore.app.host.osx-arm64/10.0.16/microsoft.netcore.app.host.osx-arm64.10.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}

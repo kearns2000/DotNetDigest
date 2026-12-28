@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "dgSpecHash": "ncBMZ3ytu2A=",
+  "success": true,
+  "projectFilePath": "/Users/patrickkearns/DotNetDigest/Hidden-Cost-Of-Padding/tests/PaddingLab.Tests/PaddingLab.Tests.csproj",
+  "expectedPackageFiles": [
+    "/Users/patrickkearns/.nuget/packages/google.protobuf/3.30.2/google.protobuf.3.30.2.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/microsoft.codecoverage/18.13.0/microsoft.codecoverage.18.13.0.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/microsoft.extensions.timeprovider.testing/10.0.0/microsoft.extensions.timeprovider.testing.10.0.0.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/microsoft.ml.onnxruntime/1.24.4/microsoft.ml.onnxruntime.1.24.4.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/microsoft.ml.onnxruntime.managed/1.24.4/microsoft.ml.onnxruntime.managed.1.24.4.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/microsoft.ml.tokenizers/2.0.1/microsoft.ml.tokenizers.2.0.1.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/microsoft.net.test.sdk/18.13.0/microsoft.net.test.sdk.18.13.0.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/microsoft.testplatform.objectmodel/18.13.0/microsoft.testplatform.objectmodel.18.13.0.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/microsoft.testplatform.testhost/18.13.0/microsoft.testplatform.testhost.18.13.0.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/system.numerics.tensors/9.0.0/system.numerics.tensors.9.0.0.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/xunit/2.9.3/xunit.2.9.3.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/xunit.abstractions/2.0.3/xunit.abstractions.2.0.3.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/xunit.analyzers/1.18.0/xunit.analyzers.1.18.0.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/xunit.assert/2.9.3/xunit.assert.2.9.3.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/xunit.core/2.9.3/xunit.core.2.9.3.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/xunit.extensibility.core/2.9.3/xunit.extensibility.core.2.9.3.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/xunit.extensibility.execution/2.9.3/xunit.extensibility.execution.2.9.3.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/xunit.runner.visualstudio/3.1.4/xunit.runner.visualstudio.3.1.4.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/microsoft.netcore.app.ref/10.0.16/microsoft.netcore.app.ref.10.0.16.nupkg.sha512",
+    "/Users/patrickkearns/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.16/microsoft.aspnetcore.app.ref.10.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}

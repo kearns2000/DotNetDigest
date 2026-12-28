@@ -1,0 +1,9 @@
+Can I change my delivery address after the order has left the warehouse?
+Where is my parcel?
+Can I collect it on Monday?
+The customer would like a new label.
+Why is the tracking reference missing?
+My order was cancelled yesterday.
+The driver could not find the address. Please check the house number and call the customer before the next attempt.
+The customer rang after receiving a message about a delayed parcel. The tracking page still shows the old address, although the change was requested before dispatch. The order was placed on Monday and the warehouse printed the label on Tuesday. Can someone check whether the driver has the updated delivery instructions? The customer can collect the parcel from the shop if that is easier.
+Please email me the proof of delivery.

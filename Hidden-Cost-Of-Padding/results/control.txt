@@ -1,0 +1,4 @@
+.NET 10.0.16 linux-x64 CPUs=9
+First query: Can I change my delivery address after the order has left the warehouse?
+IDs: 101 2064 1045 2689 2026 6959 4769 2044 1996 2344 2038 2187 1996 9746 1029 102
+Cosine vs solo: masked=1.000000000000 unmasked=0.556221817332
