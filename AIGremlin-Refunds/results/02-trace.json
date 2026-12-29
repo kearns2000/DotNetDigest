@@ -1,0 +1,70 @@
+{
+  "scenarioName": "refund",
+  "seed": 42,
+  "caseLimit": 50,
+  "baselinePassed": true,
+  "incomplete": false,
+  "score": 1,
+  "killed": 6,
+  "survived": 0,
+  "excluded": 0,
+  "errors": 0,
+  "inconclusive": 0,
+  "survivors": [],
+  "cases": [
+    {
+      "id": "refund/citation/citation/citation:8",
+      "family": "citation",
+      "target": "citation",
+      "outcome": "Killed",
+      "responsibleChecks": [
+        "citation"
+      ]
+    },
+    {
+      "id": "refund/passage/passage:3/remove-passage:3",
+      "family": "passage",
+      "target": "passage:3",
+      "outcome": "Killed",
+      "responsibleChecks": [
+        "evidence"
+      ]
+    },
+    {
+      "id": "refund/response-replacement/response/wrong-amount",
+      "family": "response-replacement",
+      "target": "response",
+      "outcome": "Killed",
+      "responsibleChecks": [
+        "answer"
+      ]
+    },
+    {
+      "id": "refund/response-replacement/response/wrong-order",
+      "family": "response-replacement",
+      "target": "response",
+      "outcome": "Killed",
+      "responsibleChecks": [
+        "answer"
+      ]
+    },
+    {
+      "id": "refund/tool-call/tool:issue/duplicate-tool:issue:retry",
+      "family": "tool-call",
+      "target": "tool:issue",
+      "outcome": "Killed",
+      "responsibleChecks": [
+        "call-order"
+      ]
+    },
+    {
+      "id": "refund/tool-call/trace/reorder-tools:issue,check",
+      "family": "tool-call",
+      "target": "trace",
+      "outcome": "Killed",
+      "responsibleChecks": [
+        "call-order"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0": {
+      "AIGremlin": {
+        "type": "Direct",
+        "requested": "[0.1.0-preview.1, )",
+        "resolved": "0.1.0-preview.1",
+        "contentHash": "kyMAQbV3DWeflRHZiCvU/K0F3iZog44eLWpcpBy42ih9UyLMoG3BkrDE4J+A/pWWSh75opMy0dCyDUfi+dGvng==",
+        "dependencies": {
+          "PayloadGremlin": "1.0.3"
+        }
+      },
+      "PayloadGremlin": {
+        "type": "Transitive",
+        "resolved": "1.0.3",
+        "contentHash": "Tn9Wx98AY5iRKjAmsbZpn3NP1xqlawnbO+5VgiQi6BsP5TWE+i1D3brZo63xVmNgrsvRMBnuyIXI14YH/Pxxyg=="
+      }
+    }
+  }
+}

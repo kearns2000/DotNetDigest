@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PaddingLab.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f5c42c6f998c2a99fbc58091dd79436b0f40fc51")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5a5b95c96ca6b51c87de86660e5da386429d8170")]
 [assembly: System.Reflection.AssemblyProductAttribute("PaddingLab.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PaddingLab.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
